@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smart Medical AI — Design System
+   Hospital-grade. Clinical blue, soft white, premium feel.
+   All colors must be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 210 40% 99%;
+    --foreground: 215 35% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 35% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 35% 15%;
+
+    /* Clinical blue */
+    --primary: 211 100% 50%;
+    --primary-foreground: 0 0% 100%;
+    --primary-glow: 199 95% 60%;
+    --primary-deep: 217 90% 38%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 215 35% 15%;
+
+    --muted: 210 30% 95%;
+    --muted-foreground: 215 16% 45%;
+
+    --accent: 187 95% 43%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84% 56%;
+    --destructive-foreground: 0 0% 100%;
+
+    /* Risk levels */
+    --risk-low: 152 65% 42%;
+    --risk-low-bg: 152 70% 95%;
+    --risk-medium: 38 95% 50%;
+    --risk-medium-bg: 38 95% 95%;
+    --risk-high: 0 84% 56%;
+    --risk-high-bg: 0 90% 96%;
+
+    --border: 214 25% 90%;
+    --input: 214 25% 90%;
+    --ring: 211 100% 50%;
+
+    --radius: 0.85rem;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(211 100% 50%) 0%, hsl(199 95% 60%) 50%, hsl(187 95% 55%) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(210 40% 99%) 0%, hsl(210 60% 96%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(0 0% 100%) 0%, hsl(210 40% 98%) 100%);
+    --gradient-mesh: radial-gradient(at 20% 10%, hsl(199 95% 90%) 0px, transparent 50%),
+                     radial-gradient(at 80% 0%, hsl(187 95% 88%) 0px, transparent 50%),
+                     radial-gradient(at 0% 100%, hsl(211 100% 92%) 0px, transparent 50%);
+
+    /* Shadows */
+    --shadow-soft: 0 1px 3px 0 hsl(215 35% 15% / 0.04), 0 1px 2px -1px hsl(215 35% 15% / 0.03);
+    --shadow-card: 0 4px 24px -8px hsl(211 60% 40% / 0.12), 0 2px 6px -2px hsl(211 60% 40% / 0.06);
+    --shadow-elegant: 0 20px 60px -20px hsl(211 100% 50% / 0.25);
+    --shadow-glow: 0 0 40px hsl(199 95% 60% / 0.35);
+
+    /* Motion */
+    --transition-smooth: cubic-bezier(0.22, 1, 0.36, 1);
+
+    --sidebar-background: 0 0% 100%;
+    --sidebar-foreground: 215 35% 20%;
+    --sidebar-primary: 211 100% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 210 40% 96%;
+    --sidebar-accent-foreground: 215 35% 15%;
+    --sidebar-border: 214 25% 90%;
+    --sidebar-ring: 211 100% 50%;
+  }
+
+  .dark {
+    --background: 217 40% 7%;
+    --foreground: 210 40% 98%;
+
+    --card: 217 35% 10%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 217 35% 10%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 199 95% 60%;
+    --primary-foreground: 217 40% 7%;
+    --primary-glow: 187 95% 55%;
+    --primary-deep: 211 100% 50%;
+
+    --secondary: 217 30% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 217 30% 14%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 187 95% 55%;
+    --accent-foreground: 217 40% 7%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 0 0% 100%;
+
+    --risk-low: 152 60% 50%;
+    --risk-low-bg: 152 50% 14%;
+    --risk-medium: 38 95% 60%;
+    --risk-medium-bg: 38 60% 14%;
+    --risk-high: 0 75% 60%;
+    --risk-high-bg: 0 60% 14%;
+
+    --border: 217 30% 18%;
+    --input: 217 30% 18%;
+    --ring: 199 95% 60%;
+
+    --gradient-hero: linear-gradient(135deg, hsl(211 100% 45%) 0%, hsl(199 95% 50%) 50%, hsl(187 95% 45%) 100%);
+    --gradient-soft: linear-gradient(180deg, hsl(217 40% 7%) 0%, hsl(217 40% 10%) 100%);
+    --gradient-card: linear-gradient(145deg, hsl(217 35% 11%) 0%, hsl(217 35% 9%) 100%);
+    --gradient-mesh: radial-gradient(at 20% 10%, hsl(211 100% 20%) 0px, transparent 50%),
+                     radial-gradient(at 80% 0%, hsl(187 95% 18%) 0px, transparent 50%),
+                     radial-gradient(at 0% 100%, hsl(199 95% 18%) 0px, transparent 50%);
+
+    --shadow-soft: 0 1px 3px 0 hsl(0 0% 0% / 0.3);
+    --shadow-card: 0 4px 24px -8px hsl(0 0% 0% / 0.5);
+    --shadow-elegant: 0 20px 60px -20px hsl(199 95% 60% / 0.3);
+    --shadow-glow: 0 0 40px hsl(199 95% 60% / 0.4);
+
+    --sidebar-background: 217 40% 9%;
+    --sidebar-foreground: 210 40% 95%;
+    --sidebar-primary: 199 95% 60%;
+    --sidebar-primary-foreground: 217 40% 7%;
+    --sidebar-accent: 217 30% 14%;
+    --sidebar-accent-foreground: 210 40% 95%;
+    --sidebar-border: 217 30% 18%;
+    --sidebar-ring: 199 95% 60%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1, h2, h3, h4 {
+    @apply tracking-tight;
+  }
+}
+
+@layer utilities {
+  .bg-mesh {
+    background-image: var(--gradient-mesh);
+  }
+  .bg-hero-gradient {
+    background-image: var(--gradient-hero);
+  }
+  .bg-soft-gradient {
+    background-image: var(--gradient-soft);
+  }
+  .bg-card-gradient {
+    background-image: var(--gradient-card);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-elegant {
+    box-shadow: var(--shadow-elegant);
+  }
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+  .transition-smooth {
+    transition: all 0.4s var(--transition-smooth);
+  }
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@keyframes fade-up {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes pulse-soft {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+@keyframes scan-line {
+  0% { transform: translateY(0%); }
+  100% { transform: translateY(100%); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+}
+
+.animate-fade-up { animation: fade-up 0.7s var(--transition-smooth) both; }
+.animate-fade-in { animation: fade-in 0.6s ease-out both; }
+.animate-pulse-soft { animation: pulse-soft 2s ease-in-out infinite; }
+.animate-scan { animation: scan-line 2.2s ease-in-out infinite alternate; }
+.animate-float { animation: float 6s ease-in-out infinite; }
